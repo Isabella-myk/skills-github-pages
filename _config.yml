@@ -1,10 +1,9 @@
 theme: minima
-title: "Isabella 的学习便签"
-description: "记录问题、整理示例，并为下一次学习留下入口。"
+title: "Isabella 的学习笔记"
+description: "记录 GitHub、Markdown 和网站发布的学习过程。"
 author: Isabella-myk
 lang: zh-CN
 timezone: Asia/Shanghai
 url: "https://isabella-myk.github.io"
 baseurl: "/skills-github-pages"
 show_excerpts: true
-
